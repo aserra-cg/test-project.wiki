@@ -1,3 +1,3 @@
 This is a test page for documentation.
 
-[Stuff](http://www.google.ca)
+[Stuff](https://github.com/aserra-cg/test-project/issues/2)
